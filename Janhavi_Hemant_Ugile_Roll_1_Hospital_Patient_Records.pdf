@@ -1,0 +1,2903 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 5
+/Kids [ 3 0 R 10 0 R 12 0 R 14 0 R 16 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 20141
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 42.51969 28.34646 Tm (JANHAVI HEMANT UGILE | Roll No 1 | Div 4 | Batch 1) Tj T* ET
+BT 1 0 0 1 527.4039 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 771.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (Smart Hospital Patient Record Management System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.51969 716.3701 cm
+q
+.933333 .952941 .976471 rg
+n 0 49 510.2362 -49 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 29.5 cm
+q
+BT 1 0 0 1 0 4.5 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (Name:) Tj /F1 10 Tf ( JANHAVI HEMANT UGILE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265.1181 29.5 cm
+q
+BT 1 0 0 1 0 4.5 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (Roll No:) Tj /F1 10 Tf ( 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 5 cm
+q
+BT 1 0 0 1 0 4.5 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (Division:) Tj /F1 10 Tf ( 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265.1181 5 cm
+q
+BT 1 0 0 1 0 4.5 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (Batch:) Tj /F1 10 Tf ( 1) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.121569 .227451 .372549 RG
+.8 w
+n 0 49 m 510.2362 49 l S
+n 0 0 m 510.2362 0 l S
+n 0 0 m 0 49 l S
+n 510.2362 0 m 510.2362 49 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 688.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Problem Statement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 596.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 77 Tm /F1 10 Tf 14.5 TL (A hospital requires a system to efficiently manage patient records. The system should allow hospital staff to) Tj T* (register new patients, search patients, and display all patient records. Since the number of patients changes) Tj T* (frequently, the records should be maintained using a Linked List to support dynamic insertion and deletion. Each) Tj T* (patient should be assigned a unique Patient ID, enabling quick retrieval of patient information using a Hash) Tj T* (Table. If multiple Patient IDs map to the same hash location, the system should implement a suitable collision) Tj T* (resolution technique such as Chaining or Open Addressing to ensure efficient data retrieval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 592.3701 cm
+Q
+q
+1 0 0 1 48.51969 563.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (This solution uses a singly Linked List for storing all records and a Hash Table \(size 10\) with Chaining for fast) Tj T* (search by Patient ID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 535.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Source Code) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42.51969 510.3701 cm
+q
+.145098 .145098 .14902 rg
+n 0 20 510.2362 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 4 cm
+q
+.8 .8 .8 rg
+BT 1 0 0 1 0 3.5 Tm /F1 8.5 Tf 12 TL (program3.cpp) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 .478431 .8 RG
+1.2 w
+n 0 0 m 510.2362 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 51.02362 62.37008 cm
+q
+.117647 .117647 .117647 rg
+n 0 448 493.2283 -448 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 436.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (1) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 436.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .772549 .52549 .752941 rg (#) Tj (include) Tj .831373 .831373 .831373 rg ( ) Tj .772549 .52549 .752941 rg (<) Tj (iostream) Tj (>) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 425.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (2) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 425.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .772549 .52549 .752941 rg (#) Tj (include) Tj .831373 .831373 .831373 rg ( ) Tj .772549 .52549 .752941 rg (<) Tj (string) Tj (>) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 414.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (3) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 414.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .772549 .52549 .752941 rg (#) Tj (include) Tj .831373 .831373 .831373 rg ( ) Tj .772549 .52549 .752941 rg (<) Tj (limits) Tj (>) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 403.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (4) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 403.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .337255 .611765 .839216 rg (using) Tj .831373 .831373 .831373 rg ( ) Tj .337255 .611765 .839216 rg (namespace) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (std) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 392 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (5) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 392 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .337255 .611765 .839216 rg (struct) Tj .831373 .831373 .831373 rg ( ) Tj .305882 .788235 .690196 rg (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 380.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (6) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 380.8 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 369.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (7) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 369.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 358.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (8) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 358.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (string) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (name) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 347.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 15.42646 0 Td (9) Tj T* -15.42646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 347.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (age) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 336 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (10) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 336 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (string) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (disease) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 324.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (11) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 324.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (next) Tj .831373 .831373 .831373 rg (;) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .415686 .6 .333333 rg (//) Tj ( ) Tj (Linked) Tj ( ) Tj (List) Tj ( ) Tj (pointer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 313.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (12) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 313.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (hashNext) Tj .831373 .831373 .831373 rg (;) Tj ( ) Tj ( ) Tj .415686 .6 .333333 rg (//) Tj ( ) Tj (Hash) Tj ( ) Tj (Table) Tj ( ) Tj (pointer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 302.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (13) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 302.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg (}) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 291.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (14) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 291.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (head) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 280 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (15) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 280 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .337255 .611765 .839216 rg (const) Tj .831373 .831373 .831373 rg ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (SIZE) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .709804 .807843 .658824 rg (10) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 268.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (16) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 268.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (hashTable) Tj .831373 .831373 .831373 rg ([) Tj .611765 .862745 .996078 rg (SIZE) Tj .831373 .831373 .831373 rg (]) Tj ( ) Tj (=) Tj ( ) Tj ({) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (}) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 257.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (17) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 257.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .862745 .862745 .666667 rg (hashFunction) Tj .831373 .831373 .831373 rg (\() Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 246.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (18) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 246.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 235.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (19) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 235.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (return) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg ( ) Tj (%) Tj ( ) Tj .611765 .862745 .996078 rg (SIZE) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 224 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (20) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 224 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 212.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (21) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 212.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (void) Tj .831373 .831373 .831373 rg ( ) Tj .862745 .862745 .666667 rg (registerPatient) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 201.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (22) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 201.6 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 190.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (23) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 190.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (new) Tj .831373 .831373 .831373 rg ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 179.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (24) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 179.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 168 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (25) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 168 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg ( ) Tj (>) Tj (>) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 156.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (26) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 156.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .415686 .6 .333333 rg (//) Tj ( ) Tj (Check) Tj ( ) Tj (for) Tj ( ) Tj (duplicate) Tj ( ) Tj (ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 145.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (27) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 145.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (hashFunction) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 134.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (28) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 134.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (hashTable) Tj .831373 .831373 .831373 rg ([) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg (]) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 123.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (29) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 123.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (while) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (!) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 112 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (30) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 112 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 100.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (31) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 100.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (if) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 89.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (32) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 89.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 78.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (33) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 78.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Patient) Tj ( ) Tj (ID) Tj ( ) Tj (already) Tj ( ) Tj (exists!) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 67.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (34) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 67.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (delete) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 56 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (35) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 56 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (return) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 44.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (36) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 44.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 33.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (37) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 33.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (hashNext) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 22.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (38) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 22.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 11.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (39) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 11.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg (.) Tj .611765 .862745 .996078 rg (ignore) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (numeric_limits) Tj .831373 .831373 .831373 rg (<) Tj .611765 .862745 .996078 rg (streamsize) Tj .831373 .831373 .831373 rg (>) Tj (:) Tj (:) Tj .611765 .862745 .996078 rg (max) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj (,) Tj ( ) Tj .807843 .568627 .470588 rg (') Tj (\\n) Tj (') Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 0 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (40) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 0 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (Name:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.235294 .235294 .235294 RG
+.4 w
+n 28.34646 0 m 28.34646 448 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+/F4 9 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+11 0 obj
+<<
+/Length 30018
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 42.51969 28.34646 Tm (JANHAVI HEMANT UGILE | Roll No 1 | Div 4 | Batch 1) Tj T* ET
+BT 1 0 0 1 527.4039 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 51.02362 65.37008 cm
+q
+.117647 .117647 .117647 rg
+n 0 728 493.2283 -728 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 716.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (41) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 716.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (getline) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg (,) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (name) Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 705.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (42) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 705.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (Age:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 694.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (43) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 694.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg ( ) Tj (>) Tj (>) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (age) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 683.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (44) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 683.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg (.) Tj .611765 .862745 .996078 rg (ignore) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (numeric_limits) Tj .831373 .831373 .831373 rg (<) Tj .611765 .862745 .996078 rg (streamsize) Tj .831373 .831373 .831373 rg (>) Tj (:) Tj (:) Tj .611765 .862745 .996078 rg (max) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj (,) Tj ( ) Tj .807843 .568627 .470588 rg (') Tj (\\n) Tj (') Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 672 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (45) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 672 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 660.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (46) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 660.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (Disease:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 649.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (47) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 649.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (getline) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg (,) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (disease) Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 638.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (48) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 638.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .415686 .6 .333333 rg (//) Tj ( ) Tj (Insert) Tj ( ) Tj (into) Tj ( ) Tj (Linked) Tj ( ) Tj (List) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 627.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (49) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 627.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (next) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (head) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 616 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (50) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 616 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (head) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 604.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (51) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 604.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .415686 .6 .333333 rg (//) Tj ( ) Tj (Insert) Tj ( ) Tj (into) Tj ( ) Tj (Hash) Tj ( ) Tj (Table) Tj ( ) Tj (using) Tj ( ) Tj (Chaining) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 593.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (52) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 593.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (hashNext) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (hashTable) Tj .831373 .831373 .831373 rg ([) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg (]) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 582.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (53) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 582.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (hashTable) Tj .831373 .831373 .831373 rg ([) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg (]) Tj ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (p) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 571.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (54) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 571.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 560 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (55) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 560 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Patient) Tj ( ) Tj (registered) Tj ( ) Tj (successfully!) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 548.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (56) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 548.8 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 537.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (57) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 537.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (void) Tj .831373 .831373 .831373 rg ( ) Tj .862745 .862745 .666667 rg (searchPatient) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 526.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (58) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 526.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 515.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (59) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 515.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 504 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (60) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 504 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID) Tj ( ) Tj (to) Tj ( ) Tj (search:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 492.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (61) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 492.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg ( ) Tj (>) Tj (>) Tj ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 481.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (62) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 481.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (hashFunction) Tj .831373 .831373 .831373 rg (\() Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 470.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (63) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 470.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (hashTable) Tj .831373 .831373 .831373 rg ([) Tj .611765 .862745 .996078 rg (index) Tj .831373 .831373 .831373 rg (]) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 459.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (64) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 459.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (while) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (!) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 448 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (65) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 448 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 436.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (66) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 436.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (if) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 425.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (67) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 425.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 414.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (68) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 414.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (\\n) Tj (Patient) Tj ( ) Tj (Found!) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 403.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (69) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 403.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (ID:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 392 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (70) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 392 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Name:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (name) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 380.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (71) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 380.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Age:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (age) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 369.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (72) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 369.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Disease:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (disease) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 358.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (73) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 358.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (return) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 347.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (74) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 347.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 336 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (75) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 336 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (hashNext) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 324.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (76) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 324.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 313.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (77) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 313.6 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 302.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (78) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 302.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Patient) Tj ( ) Tj (not) Tj ( ) Tj (found!) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 291.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (79) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 291.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 280 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (80) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 280 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (void) Tj .831373 .831373 .831373 rg ( ) Tj .862745 .862745 .666667 rg (displayPatients) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 268.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (81) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 268.8 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 257.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (82) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 257.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (Patient) Tj .831373 .831373 .831373 rg (*) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (head) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 246.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (83) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 246.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 235.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (84) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 235.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (if) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 224 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (85) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 224 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 212.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (86) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 212.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (No) Tj ( ) Tj (patient) Tj ( ) Tj (records) Tj ( ) Tj (available.) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 201.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (87) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 201.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (return) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 190.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (88) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 190.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 179.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (89) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 179.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (\\n) Tj (---) Tj ( ) Tj (All) Tj ( ) Tj (Patient) Tj ( ) Tj (Records) Tj ( ) Tj (---) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 168 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (90) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 168 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (while) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (!) Tj (=) Tj ( ) Tj .337255 .611765 .839216 rg (NULL) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 156.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (91) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 156.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 145.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (92) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 145.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (\\n) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (id) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 134.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (93) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 134.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Name:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (name) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 123.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (94) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 123.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Age:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (age) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 112 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (95) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 112 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Disease:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (disease) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .611765 .862745 .996078 rg (endl) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 100.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (96) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 100.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg ( ) Tj (=) Tj ( ) Tj .611765 .862745 .996078 rg (temp) Tj .831373 .831373 .831373 rg (-) Tj (>) Tj .611765 .862745 .996078 rg (next) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 89.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (97) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 89.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 78.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (98) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 78.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 67.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 10.50646 0 Td (99) Tj T* -10.50646 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 67.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .862745 .862745 .666667 rg (main) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 56 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (100) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 56 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 44.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (101) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 44.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .305882 .788235 .690196 rg (int) Tj .831373 .831373 .831373 rg ( ) Tj .611765 .862745 .996078 rg (choice) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 33.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (102) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 33.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (do) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 22.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (103) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 22.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 11.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (104) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 11.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (\\n) Tj (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 0 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (105) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 0 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.235294 .235294 .235294 RG
+.4 w
+n 28.34646 0 m 28.34646 728 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+13 0 obj
+<<
+/Length 16807
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 42.51969 28.34646 Tm (JANHAVI HEMANT UGILE | Roll No 1 | Div 4 | Batch 1) Tj T* ET
+BT 1 0 0 1 527.4039 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 51.02362 513.3701 cm
+q
+.117647 .117647 .117647 rg
+n 0 280 493.2283 -280 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 268.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (106) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 268.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 257.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (107) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 257.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 246.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (108) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 246.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (4.) Tj ( ) Tj (Exit) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 235.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (109) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 235.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 224 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (110) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 224 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cin) Tj .831373 .831373 .831373 rg ( ) Tj (>) Tj (>) Tj ( ) Tj .611765 .862745 .996078 rg (choice) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 212.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (111) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 212.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (switch) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (choice) Tj .831373 .831373 .831373 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 201.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (112) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 201.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ({) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 190.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (113) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 190.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (case) Tj .831373 .831373 .831373 rg ( ) Tj .709804 .807843 .658824 rg (1) Tj .831373 .831373 .831373 rg (:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 179.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (114) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 179.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (registerPatient) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 168 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (115) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 168 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (break) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 156.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (116) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 156.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (case) Tj .831373 .831373 .831373 rg ( ) Tj .709804 .807843 .658824 rg (2) Tj .831373 .831373 .831373 rg (:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 145.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (117) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 145.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (searchPatient) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 134.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (118) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 134.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (break) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 123.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (119) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 123.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (case) Tj .831373 .831373 .831373 rg ( ) Tj .709804 .807843 .658824 rg (3) Tj .831373 .831373 .831373 rg (:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 112 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (120) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 112 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (displayPatients) Tj .831373 .831373 .831373 rg (\() Tj (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 100.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (121) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 100.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (break) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 89.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (122) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 89.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (case) Tj .831373 .831373 .831373 rg ( ) Tj .709804 .807843 .658824 rg (4) Tj .831373 .831373 .831373 rg (:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 78.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (123) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 78.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Exiting) Tj ( ) Tj (program...) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 67.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (124) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 67.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (break) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 56 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (125) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 56 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .337255 .611765 .839216 rg (default) Tj .831373 .831373 .831373 rg (:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 44.8 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (126) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 44.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj .611765 .862745 .996078 rg (cout) Tj .831373 .831373 .831373 rg ( ) Tj (<) Tj (<) Tj ( ) Tj .807843 .568627 .470588 rg (") Tj (Invalid) Tj ( ) Tj (choice!) Tj (\\n) Tj (") Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 33.6 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (127) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 33.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 22.4 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (128) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 22.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj (}) Tj ( ) Tj .772549 .52549 .752941 rg (while) Tj .831373 .831373 .831373 rg ( ) Tj (\() Tj .611765 .862745 .996078 rg (choice) Tj .831373 .831373 .831373 rg ( ) Tj (!) Tj (=) Tj ( ) Tj .709804 .807843 .658824 rg (4) Tj .831373 .831373 .831373 rg (\)) Tj (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 11.2 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (129) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 11.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.2 TL /F3 8.2 Tf .831373 .831373 .831373 rg ( ) Tj ( ) Tj ( ) Tj ( ) Tj .772549 .52549 .752941 rg (return) Tj .831373 .831373 .831373 rg ( ) Tj .709804 .807843 .658824 rg (0) Tj .831373 .831373 .831373 rg (;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 2 0 cm
+q
+.521569 .521569 .521569 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL 5.586457 0 Td (130) Tj T* -5.586457 0 Td ET
+Q
+Q
+q
+1 0 0 1 36.34646 0 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.2 Tf 11.2 TL (}) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.235294 .235294 .235294 RG
+.4 w
+n 28.34646 0 m 28.34646 280 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 485.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Output \(Sample Run\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 451.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (Test inputs: register 101, 111 and 205; try duplicate ID 101; search 111 \(found\) and 999 \(not found\); display all;) Tj T* (exit. IDs 101 and 111 both hash to index 1 \(id % 10\), which demonstrates a collision.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 446.3701 cm
+Q
+q
+1 0 0 1 42.51969 69.97008 cm
+q
+.117647 .117647 .117647 rg
+n 0 376.4 510.2362 -376.4 re f*
+.145098 .145098 .14902 rg
+n 0 376.4 510.2362 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 360.4 cm
+q
+.8 .8 .8 rg
+BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL (TERMINAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 344 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (PS C:\\) Tj (>) Tj .831373 .831373 .831373 rg ( g++ program3.cpp -o program3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 330.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (PS C:\\) Tj (>) Tj .831373 .831373 .831373 rg ( .\\program3.exe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 317.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 304.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 291.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 278 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 264.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 251.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 238.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj .862745 .862745 .666667 rg (101) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 225.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (Name:) Tj ( ) Tj .862745 .862745 .666667 rg (Ravi) Tj ( ) Tj (Sharma) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 212 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Age:) Tj ( ) Tj .862745 .862745 .666667 rg (45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 198.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Disease:) Tj ( ) Tj .862745 .862745 .666667 rg (Diabetes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 185.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (registered) Tj ( ) Tj (successfully!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 172.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 159.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 146 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 132.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 119.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 106.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 93.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 80 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj .862745 .862745 .666667 rg (111) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 66.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (Name:) Tj ( ) Tj .862745 .862745 .666667 rg (Anita) Tj ( ) Tj (Desai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 53.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Age:) Tj ( ) Tj .862745 .862745 .666667 rg (32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 40.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Disease:) Tj ( ) Tj .862745 .862745 .666667 rg (Fever) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 27.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (registered) Tj ( ) Tj (successfully!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 14 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 .8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 .478431 .8 RG
+1.2 w
+n 0 356.4 m 510.2362 356.4 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+15 0 obj
+<<
+/Length 8871
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 42.51969 28.34646 Tm (JANHAVI HEMANT UGILE | Roll No 1 | Div 4 | Batch 1) Tj T* ET
+BT 1 0 0 1 527.4039 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 42.51969 60.57008 cm
+q
+.117647 .117647 .117647 rg
+n 0 732.8 510.2362 -20 re f*
+.117647 .117647 .117647 rg
+n 0 712.8 510.2362 -712.8 re f*
+.145098 .145098 .14902 rg
+n 0 732.8 510.2362 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 716.8 cm
+q
+.8 .8 .8 rg
+BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL (TERMINAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 700.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 687.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 674 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 660.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 647.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 634.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj .862745 .862745 .666667 rg (205) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 621.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (Name:) Tj ( ) Tj .862745 .862745 .666667 rg (Rahul) Tj ( ) Tj (Patil) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 608 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Age:) Tj ( ) Tj .862745 .862745 .666667 rg (28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 594.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Disease:) Tj ( ) Tj .862745 .862745 .666667 rg (Asthma) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 581.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (registered) Tj ( ) Tj (successfully!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 568.4 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 555.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 542 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 528.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 515.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 502.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 489.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 476 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj .862745 .862745 .666667 rg (101) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 462.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (ID) Tj ( ) Tj (already) Tj ( ) Tj (exists!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 449.6 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 436.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 423.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 410 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 396.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 383.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 370.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 357.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID) Tj ( ) Tj (to) Tj ( ) Tj (search:) Tj ( ) Tj .862745 .862745 .666667 rg (111) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 344 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 330.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (Found!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 317.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (ID:) Tj ( ) Tj (111) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 304.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Name:) Tj ( ) Tj (Anita) Tj ( ) Tj (Desai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 291.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Age:) Tj ( ) Tj (32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 278 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Disease:) Tj ( ) Tj (Fever) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 264.8 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 251.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 238.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 225.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 212 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 198.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 185.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 172.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (Patient) Tj ( ) Tj (ID) Tj ( ) Tj (to) Tj ( ) Tj (search:) Tj ( ) Tj .862745 .862745 .666667 rg (999) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 159.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (not) Tj ( ) Tj (found!) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 146 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 132.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 119.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 106.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 93.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 80 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 66.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 53.6 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 40.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (All) Tj ( ) Tj (Patient) Tj ( ) Tj (Records) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 27.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 14 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj (205) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 .8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Name:) Tj ( ) Tj (Rahul) Tj ( ) Tj (Patil) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 .478431 .8 RG
+1.2 w
+n 0 712.8 m 510.2362 712.8 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+17 0 obj
+<<
+/Length 5212
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 42.51969 28.34646 Tm (JANHAVI HEMANT UGILE | Roll No 1 | Div 4 | Batch 1) Tj T* ET
+BT 1 0 0 1 527.4039 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 42.51969 509.3701 cm
+q
+.117647 .117647 .117647 rg
+n 0 284 510.2362 -20 re f*
+.117647 .117647 .117647 rg
+n 0 264 510.2362 -264 re f*
+.145098 .145098 .14902 rg
+n 0 284 510.2362 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 10 268 cm
+q
+.8 .8 .8 rg
+BT 1 0 0 1 0 4 Tm /F2 8 Tf 12 TL (TERMINAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 251.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Age:) Tj ( ) Tj (28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 238.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Disease:) Tj ( ) Tj (Asthma) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 225.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 212 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj (111) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 198.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Name:) Tj ( ) Tj (Anita) Tj ( ) Tj (Desai) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 185.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Age:) Tj ( ) Tj (32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 172.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Disease:) Tj ( ) Tj (Fever) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 159.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 146 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Patient) Tj ( ) Tj (ID:) Tj ( ) Tj (101) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 132.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Name:) Tj ( ) Tj (Ravi) Tj ( ) Tj (Sharma) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 119.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Age:) Tj ( ) Tj (45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 106.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Disease:) Tj ( ) Tj (Diabetes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 93.2 cm
+q
+.831373 .831373 .831373 rg
+BT 1 0 0 1 0 3 Tm /F3 8.6 Tf 11.6 TL ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 80 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .305882 .788235 .690196 rg (---) Tj ( ) Tj (Hospital) Tj ( ) Tj (Management) Tj ( ) Tj (System) Tj ( ) Tj (---) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 66.8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (1.) Tj ( ) Tj (Register) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 53.6 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (2.) Tj ( ) Tj (Search) Tj ( ) Tj (Patient) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 40.4 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (3.) Tj ( ) Tj (Display) Tj ( ) Tj (All) Tj ( ) Tj (Patients) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 27.2 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (4.) Tj ( ) Tj (Exit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 14 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Enter) Tj ( ) Tj (your) Tj ( ) Tj (choice:) Tj ( ) Tj .862745 .862745 .666667 rg (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 10 .8 cm
+q
+BT 1 0 0 1 0 3 Tm 11.6 TL /F3 8.6 Tf .831373 .831373 .831373 rg (Exiting) Tj ( ) Tj (program...) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+0 .478431 .8 RG
+1.2 w
+n 0 264 m 510.2362 264 l S
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 481.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Data Structure Layout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 461.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10 Tf 14.5 TL (Hash Table \(Chaining\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 458.8701 cm
+Q
+q
+1 0 0 1 48.51969 433.6701 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 10 16 Tm /F3 9.2 Tf 12.6 TL (index 1 : [111 Anita Desai] -> [101 Ravi Sharma] -> NULL   \(collision handled by chain\)) Tj T* (index 5 : [205 Rahul Patil] -> NULL) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 427.6701 cm
+Q
+q
+1 0 0 1 48.51969 413.1701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10 Tf 14.5 TL (Linked List \(new patient inserted at head\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 410.1701 cm
+Q
+q
+1 0 0 1 48.51969 397.5701 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 10 3.4 Tm /F3 9.2 Tf 12.6 TL (head -> [205 Rahul Patil] -> [111 Anita Desai] -> [101 Ravi Sharma] -> NULL) Tj T* ET
+Q
+q
+1 0 0 1 48.51969 369.5701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 12 Tf 16 TL (Explanation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 335.5701 cm
+q
+BT 1 0 0 1 0 19 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (registerPatient\(\)) Tj /F1 10 Tf ( first checks the hash chain for a duplicate ID, then inserts the new node at the head of the) Tj T* (linked list and at the head of its hash chain.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 332.5701 cm
+Q
+q
+1 0 0 1 48.51969 303.5701 cm
+q
+BT 1 0 0 1 0 19 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (searchPatient\(\)) Tj /F1 10 Tf ( computes ) Tj /F4 10 Tf (id % 10) Tj /F1 10 Tf ( and walks only that one chain, so lookup is much faster than scanning the) Tj T* (whole list.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 300.5701 cm
+Q
+q
+1 0 0 1 48.51969 286.0701 cm
+q
+BT 1 0 0 1 0 4.5 Tm 14.5 TL /F2 10 Tf 0 0 0 rg (displayPatients\(\)) Tj /F1 10 Tf ( traverses the linked list from head to NULL, so the newest patient is shown first.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+18 0 obj
+<<
+/Author (\050anonymous\051)
+/CreationDate (D\07220261204174505\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261204174505\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Smart Hospital Patient Record Management System)
+/Trapped /False
+>>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000170 00000 n 
+0000000369 00000 n 
+0000020563 00000 n 
+0000020624 00000 n 
+0000020731 00000 n 
+0000020843 00000 n 
+0000020948 00000 n 
+0000021063 00000 n 
+0000021264 00000 n 
+0000051336 00000 n 
+0000051537 00000 n 
+0000068398 00000 n 
+0000068599 00000 n 
+0000077523 00000 n 
+0000077724 00000 n 
+0000082989 00000 n 
+trailer
+<<
+/Size 19
+/Root 1 0 R
+/Info 18 0 R
+/ID [ <24355749e0ba824ca825c196271b9a17> <24355749e0ba824ca825c196271b9a17> ]
+>>
+startxref
+83344
+%%EOF
